@@ -9,9 +9,9 @@ require (
 	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/joho/godotenv v1.5.1
-	github.com/shepard-labs/go-ai-sdk/anthropic v1.0.22
-	github.com/shepard-labs/go-ai-sdk/google v1.0.22
-	github.com/shepard-labs/go-ai-sdk/openrouter v1.0.22
+	github.com/shepard-labs/go-ai-sdk/anthropic v1.0.24
+	github.com/shepard-labs/go-ai-sdk/google v1.0.24
+	github.com/shepard-labs/go-ai-sdk/openrouter v1.0.24
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	google.golang.org/api v0.319.0
